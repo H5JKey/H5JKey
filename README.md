@@ -4,9 +4,9 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-1E3A8A?style=flat-square&logo=linux&logoColor=white)
 
-3rd-year CS student at MSU CMC.
+3rd-year CS student at MSU CMC
 
-C++ developer with Python experience.
+C++ developer with Python experience
 
 ### Featured Projects
 
