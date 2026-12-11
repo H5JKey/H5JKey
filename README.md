@@ -1,8 +1,8 @@
-Hi, I’m Ivan 👋
+# Hi, I’m Ivan 👋
 
 3rd-year CS student at MSU CMC.
 
-C++ / Python developer.
+C++ developer.
 
 ## Featured Projects
 
